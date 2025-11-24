@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>web developer </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased">
+    <header class="bg-white shadow">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-6">
+                <a href="index.html" class="text-2xl font-bold">it's Joy</a>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-gray-700 hover:text-indigo-600">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-indigo-600">About</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-indigo-600">Contact</a>
+                </nav>
+                <button id="nav-toggle" class="md:hidden px-3 py-2 rounded border border-gray-200">☰</button>
+            </div>
+        </div>
+        <div id="mobile-nav" class="md:hidden hidden border-t border-gray-100">
+            <div class="px-4 py-3 space-y-1">
+                <a href="index.html" class="block">Home</a>
+                <a href="about.html" class="block">About</a>
+                <a href="contact.html" class="block">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-10">
+        <section class="bg-white rounded shadow p-8">
+            <h1 class="text-3xl font-bold mb-4">About Me</h1>
+            <p class="text-gray-600 mb-4">I'm a front-end developer focused on building accessible and maintainable user
+                interfaces. I enjoy translating designs into pixel-perfect, high-performance web pages.</p>
+
+            <h2 class="text-xl font-semibold mt-6">Experience</h2>
+            <ul class="list-disc list-inside text-gray-600 mt-2">
+                <li>Frontend developer at ExampleCo — built component libraries and responsive apps.</li>
+                <li>Freelance projects — landing pages, small web apps, UI performance optimizations.</li>
+            </ul>
+
+            <h2 class="text-xl font-semibold mt-6">Tools</h2>
+            <div class="flex flex-wrap gap-2 mt-2">
+                <span class="px-3 py-1 bg-gray-100 rounded">HTML</span>
+                <span class="px-3 py-1 bg-gray-100 rounded">CSS</span>
+                <span class="px-3 py-1 bg-gray-100 rounded">JavaScript</span>
+                <span class="px-3 py-1 bg-gray-100 rounded">Tailwind</span>
+                <span class="px-3 py-1 bg-gray-100 rounded">React</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white border-t mt-12">
+        <div class="max-w-6xl mx-auto px-4 py-6 text-sm text-gray-600">
+            © <span id="year"></span> joy
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

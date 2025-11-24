@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Web Developer — Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="description" content="Portfolio of a frontend web developer." />
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased">
+    <header class="bg-white shadow">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-6">
+                <a href="index.html" class="text-2xl font-bold">it's Joy
+                </a>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-gray-700 hover:text-indigo-600">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-indigo-600">About</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-indigo-600">Contact</a>
+                </nav>
+                <button id="nav-toggle" class="md:hidden px-3 py-2 rounded border border-gray-200">
+                    ☰
+                </button>
+            </div>
+        </div>
+        <div id="mobile-nav" class="md:hidden hidden border-t border-gray-100">
+            <div class="px-4 py-3 space-y-1">
+                <a href="index.html" class="block">Home</a>
+                <a href="about.html" class="block">About</a>
+                <a href="contact.html" class="block">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-10">
+        <section class="text-center py-12">
+            <h1 class="text-4xl sm:text-5xl font-extrabold mb-4">Hi — I'm Joyfridah</h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">I build accessible, performant front-end experiences
+                using modern HTML, JavaScript, and Tailwind CSS.</p>
+            <div class="mt-8 flex justify-center gap-4">
+                <a href="contact.html"
+                    class="inline-block bg-indigo-600 text-white px-5 py-3 rounded hover:bg-indigo-700">Contact me</a>
+                <a href="#projects" class="inline-block border border-gray-200 px-5 py-3 rounded hover:bg-gray-100">See
+                    projects</a>
+            </div>
+        </section>
+
+
+        <section class="mt-12 mb-20">
+            <h2 class="text-2xl font-bold mb-4">Skills</h2>
+            <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-white rounded shadow text-sm">HTML</span>
+                <span class="px-3 py-1 bg-white rounded shadow text-sm">CSS</span>
+                <span class="px-3 py-1 bg-white rounded shadow text-sm">JavaScript</span>
+                <span class="px-3 py-1 bg-white rounded shadow text-sm">Tailwind CSS</span>
+                <span class="px-3 py-1 bg-white rounded shadow text-sm">Accessibility</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white border-t mt-12">
+        <div class="max-w-6xl mx-auto px-4 py-6 text-sm text-gray-600">
+            © <span id="year"></span> joy — Frontend Developer • <a href="contact.html" class="text-indigo-600">Get
+                in touch</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
